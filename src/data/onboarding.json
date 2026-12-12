@@ -1,0 +1,5 @@
+[
+  { "icon": "qr-code", "title": "Make QR codes for anything", "body": "Links, Wi-Fi passwords, contact cards, phone numbers, emails, SMS and map locations. Generated right on your phone." },
+  { "icon": "scan", "title": "Scan safely", "body": "See exactly what a code contains before anything opens. Links only open after you confirm." },
+  { "icon": "lock-closed", "title": "No internet needed", "body": "QRly doesn’t use online QR services. Codes, images and history stay on this device." }
+]
